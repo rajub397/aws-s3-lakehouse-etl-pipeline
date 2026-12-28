@@ -9,3 +9,4 @@ local_data/
 *.parquet
 *.crc
 .DS_Store
+docs/*.pdf
